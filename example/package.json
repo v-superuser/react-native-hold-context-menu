@@ -1,0 +1,28 @@
+{
+  "name": "react-native-hold-context-menu-example",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo run:ios",
+    "android": "expo run:android",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~57.0.16",
+    "expo-blur": "~57.0.2",
+    "expo-haptics": "~57.0.1",
+    "expo-status-bar": "~57.0.1",
+    "react": "19.2.3",
+    "react-native": "0.86.2",
+    "react-native-hold-context-menu": "file:..",
+    "react-native-reanimated": "4.5.1",
+    "react-native-safe-area-context": "~5.7.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  }
+}

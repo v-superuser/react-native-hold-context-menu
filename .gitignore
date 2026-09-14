@@ -1,0 +1,11 @@
+node_modules/
+build/
+ios/build/
+*.log
+.DS_Store
+
+# example app
+example/node_modules/
+example/.expo/
+example/ios/
+example/android/
