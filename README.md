@@ -64,6 +64,20 @@ npx expo install react-native-hold-context-menu
 Also needs `expo-blur`, `expo-haptics`, `react-native-reanimated`, and
 `react-native-safe-area-context` — install whichever of these your app doesn't already have.
 
+### Linking a local checkout
+
+A registry install needs nothing extra. If you link a checkout with `file:`/`npm link`, add its
+directory to `watchFolders` and blocklist its nested `node_modules` in the app's `metro.config.js`
+— otherwise Metro resolves this package's imports against that checkout's own dev install and the
+app bundles a second copy of react/expo-modules-core, which crashes at startup
+(`Cannot read property 'viewManagersMetadata' of null`).
+
+```js
+config.watchFolders = [...(config.watchFolders ?? []), PKG_DIR];
+config.resolver.blockList = [new RegExp(`^${PKG_DIR}/node_modules/.*$`)];
+config.resolver.nodeModulesPaths = [path.resolve(__dirname, 'node_modules')];
+```
+
 ## Usage
 
 ### Plain action menu (default preview)
