@@ -1,7 +1,7 @@
 # react-native-hold-context-menu — agent orientation
 
 Read before touching code. This is a small, standalone Expo module + JS package — not part of a
-larger app — extracted from [TotalHealth](https://github.com/v-superuser/totalhealth), where it's
+larger app — extracted from TotalHealth (a private app), where it's
 still used daily. See the README's "Why this exists" section for the design rationale (three
 third-party context-menu libraries evaluated and ruled out, and why).
 

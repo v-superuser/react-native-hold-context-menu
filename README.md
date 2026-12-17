@@ -26,6 +26,11 @@ import { HoldContextMenu } from 'react-native-hold-context-menu';
 
 ## Why this exists
 
+> The library comparison below reflects what was tested in September 2026 (Expo SDK 57, React
+> Native 0.86). Those libraries keep moving — `react-native-ios-context-menu` 3.x now lists New
+> Architecture support and `@expo/ui` has a `ContextMenu.Preview` — so check their current state
+> if one of them fits your case better.
+
 Long-press-to-peek with a real `UIMenu` is a standard iOS interaction
 (`UIContextMenuInteraction`), but wiring it into a React Native app — especially one on the New
 Architecture, and especially with a _custom_ preview (not just the interacted view itself lifted)
